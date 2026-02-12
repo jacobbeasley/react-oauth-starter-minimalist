@@ -9,7 +9,6 @@ build/
 
 # Environment files
 .env
-.env.*
 
 # Logs
 yarn-debug.log*
