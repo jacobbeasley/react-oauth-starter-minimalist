@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+node_modules/
+dist/
+build/
+.vite/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+lerna-debug.log*
+
+# IDEs / editors
+
+node_modules
+dist
+dist-ssr
+*.local
+
+
+# TypeScript
+# Editor directories and files
+
+# Misc
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# others
+.env
